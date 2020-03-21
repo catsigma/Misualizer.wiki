@@ -63,5 +63,5 @@ const diff_result = Misualizer.diff(
   michelson_value_in_JSON_2
 )
 const renderer = Misualizer.getGraphRenderer()
-const svg = renderer.renderDiff(diff_result)
+const svg_result = renderer.renderDiff(diff_result)
 ```
