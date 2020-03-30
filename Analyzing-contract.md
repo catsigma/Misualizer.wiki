@@ -22,7 +22,7 @@ Chrome, Microsoft Edge, Safari on desktop operation systems(Windows, MacOS, Linu
 
 ## How to use custom parameters
 
-Custom parameters allow users to change the default stack variables before the parsing. By default, Misualizer will use a mocked `parameter` from the type of the contract parameter, a mocked `storage` from the type of the contract storage and some default definitions(like the value of SOURCE instruction is `SOURCE` and the value of SELF instruction is `SELF`, etc).
+Custom parameters allow users to change the default stack variables before the parsing. By default, Misualizer will use a mocked `parameter` from the type of the contract parameter, a mocked `storage` from the type of the contract storage and some default definitions(like the value of SOURCE instruction is `SOURCE` and the value of SELF instruction is `SELF`, etc). After confirming the parameters, the parsed stack result of each node will change due to your input.
 
 Users can change these values easily. 
 * For the custom parameter and storage part, you have to set a JSON Michelson value([Micheline](https://gitlab.com/tezos/tezos/-/blob/master/docs/whitedoc/michelson.rst#L2057)) for the field. 
