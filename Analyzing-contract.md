@@ -3,7 +3,7 @@ Misualizer can show graph for Michelson contracts.
 <img width="665" alt="misualizer-doc" src="https://user-images.githubusercontent.com/26104967/77246876-64184e80-6c66-11ea-9257-44c72a5c2e93.png">
 
 ## Operation
-1. You need to click one node to activate the path finding algorithm, and the current path will glow.
+1. You need to click one node to activate the path finding algorithm, and the current path will glow. Usually you can choose the blue purple node(because it means to be an end node of the flow).
 2. Then you can select each potential path to change the current glowing path.
 3. You can hover on the glowing nodes to check the detailed **Code**, **Stack** infomations.
 
