@@ -7,3 +7,6 @@ is a bad idea in the decentralized world. Even the contract developers cannot ea
 possible behaviors without checking the code carefully.
 So here comes the Misualizer. A tool to visualize all possible behaviors and trace all internal
 transactions to get the whole picture of different entries in contracts.
+
+# Browser compatibility
+Chrome, Microsoft Edge, Safari on desktop operation systems(Windows, MacOS, Linux).
