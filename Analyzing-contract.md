@@ -1,5 +1,8 @@
 Misualizer can show graph for Michelson contracts.
 
+# Browser compatibility
+Chrome, Microsoft Edge, Safari on desktop operation systems(Windows, MacOS, Linux).
+
 <img width="665" alt="misualizer-doc" src="https://user-images.githubusercontent.com/26104967/77246876-64184e80-6c66-11ea-9257-44c72a5c2e93.png">
 
 ## Operation
@@ -16,3 +19,11 @@ Misualizer can show graph for Michelson contracts.
 5. The nodes graph shows the entire code structure of the contract. The glowing ones are from the current selected path. **Dark** node is normal node which contains linear block of codes. **Green** node is branch node which is one of the `'IF', 'IF_LEFT', 'IF_NONE', 'IF_CONS', 'LOOP', 'LOOP_LEFT' or 'ITER'`. **Blue(purple)** node is an end node which presents the end of the current flow path. **Red** node is also an end node but with `failure` result.
 6. When your mouse hover on a single node in the current flow path, this part will display the result stacks after pass though the current node. Each small yellow block is an stack item.
 7. All the possible paths you can select when you click one node.
+
+## How to use custom parameters
+
+Custom parameters allow users to change the default stack variables before the parsing. By default, Misualizer will use a mocked `parameter` from the type of the contract parameter, a mocked `storage` from the type of the contract storage and some default definitions(like the value of SOURCE instruction is `SOURCE` and the value of SELF instruction is `SELF`, etc).
+
+Users can change these values easily. 
+* For the custom parameter and storage part, you have to set a JSON Michelson value([Micheline](https://gitlab.com/tezos/tezos/-/blob/master/docs/whitedoc/michelson.rst#L2057)) for the field. 
+* For the custom environment arguments, you can just input any string value for each field.
