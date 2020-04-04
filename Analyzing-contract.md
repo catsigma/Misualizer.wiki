@@ -19,6 +19,14 @@ Chrome, Microsoft Edge, Safari on desktop operation systems(Windows, MacOS, Linu
 5. The nodes graph shows the entire code structure of the contract. The glowing ones are from the current selected path. **Dark** node is normal node which contains linear block of codes. **Green** node is branch node which is one of the `'IF', 'IF_LEFT', 'IF_NONE', 'IF_CONS', 'LOOP', 'LOOP_LEFT' or 'ITER'`. **Blue(purple)** node is an end node which presents the end of the current flow path. **Red** node is also an end node but with `failure` result.
 6. When your mouse hover on a single node in the current flow path, this part will display the result stacks after pass though the current node. Each small yellow block is an stack item.
 7. All the possible paths you can select when you click one node.
+8. What is **`CURSOR`**? The `CURSOR` is a custom instruction which is derived from the `DIP`. `CURSOR +{offset}` means the start of `DIP` and `CURSOR -{offset}` means the end of `DIP`.
+```
+DIP {         ...         }
+    ^                     ^
+    |                     |
+CURSOR +1              CURSOR -1
+```
+
 
 ## How to use custom parameters
 
