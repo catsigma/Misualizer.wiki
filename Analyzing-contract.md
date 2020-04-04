@@ -35,3 +35,12 @@ Custom parameters allow users to change the default stack variables before the p
 Users can change these values easily. 
 * For the custom parameter and storage part, you have to set a JSON Michelson value([Micheline](https://gitlab.com/tezos/tezos/-/blob/master/docs/whitedoc/michelson.rst#L2057)) for the field. 
 * For the custom environment arguments, you can just input any string value for each field.
+
+## How to get Micheline from Michelson?
+Get the official `tezos-client` and pick a RPC node.
+
+Try this command:
+
+`tezos-client typecheck data {michelson-data} against type {michelson-type} -l` to get the Micheline form of `{michelson-data}` and `{michelson-type}`. 
+
+`-l` will log all requests to the node, which means you can get the Micheline values that being transferred to a RPC node.
