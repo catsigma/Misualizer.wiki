@@ -44,3 +44,5 @@ Try this command:
 `tezos-client typecheck data {michelson-data} against type {michelson-type} -l` to get the Micheline form of `{michelson-data}` and `{michelson-type}`. 
 
 `-l` will log all requests to the node, which means you can get the Micheline values that being transferred to a RPC node.
+
+Go check [https://tezos.gitlab.io/api/cli-commands.html](https://tezos.gitlab.io/api/cli-commands.html) for details.
