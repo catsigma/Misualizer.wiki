@@ -41,7 +41,7 @@ Get the official `tezos-client` and pick a RPC node.
 
 Try this command:
 
-`tezos-client typecheck data {michelson-data} against type {michelson-type} -l` to get the Micheline form of `{michelson-data}` and `{michelson-type}`. 
+`tezos-client -l typecheck data {michelson-data} against type {michelson-type}` to get the Micheline form of `{michelson-data}` and `{michelson-type}`. 
 
 `-l` will log all requests to the node, which means you can get the Micheline values that being transferred to a RPC node.
 
